@@ -1,0 +1,138 @@
+{
+  "name": "رسم وضوء: ابدأ من جديد",
+  "format": "portrait",
+  "sketch": {
+    "beats": [
+      {
+        "text": "هل جرّبت أن {تبدأ} من جديد؟",
+        "bg": "navy",
+        "people": [
+          {
+            "poses": [
+              "stand",
+              [
+                0.8,
+                "lookUp"
+              ]
+            ]
+          }
+        ],
+        "symbols": [
+          {
+            "symbol": "question",
+            "at": 0.6
+          }
+        ]
+      },
+      {
+        "text": "كل يوم {فكرة} صغيرة",
+        "bg": "cream",
+        "people": [
+          {
+            "poses": [
+              "think",
+              [
+                1.4,
+                "point"
+              ]
+            ]
+          }
+        ],
+        "symbols": [
+          {
+            "symbol": "bulb",
+            "at": 0.8
+          }
+        ]
+      },
+      {
+        "text": "تسقط {مرة}",
+        "bg": "sand",
+        "people": [
+          {
+            "poses": [
+              "stand",
+              [
+                0.4,
+                "lie"
+              ]
+            ]
+          }
+        ],
+        "scribble": {
+          "person": 0,
+          "at": 0.9
+        }
+      },
+      {
+        "text": "ثم {تقوم} من جديد",
+        "bg": "sand",
+        "tr": "wipe",
+        "people": [
+          {
+            "poses": [
+              "kneel",
+              [
+                0.9,
+                "kneelDua"
+              ],
+              [
+                2.0,
+                "stand"
+              ]
+            ],
+            "light": true
+          }
+        ],
+        "symbols": [
+          {
+            "symbol": "arcs",
+            "at": 2.1
+          }
+        ]
+      },
+      {
+        "text": "والطريق {مفتوح} أمامك",
+        "bg": "peach",
+        "people": [
+          {
+            "poses": [
+              "walk"
+            ],
+            "move": [
+              18,
+              46
+            ]
+          }
+        ],
+        "door": {
+          "at": 0.4
+        }
+      },
+      {
+        "text": "ابدأ {اليوم}",
+        "bg": "night",
+        "people": [
+          {
+            "poses": [
+              "raise"
+            ],
+            "light": true
+          }
+        ],
+        "symbols": [
+          {
+            "symbol": "stars"
+          },
+          {
+            "symbol": "moon",
+            "x": 74,
+            "y": 36,
+            "size": 14,
+            "at": 0.3
+          }
+        ]
+      }
+    ]
+  }
+}

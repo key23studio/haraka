@@ -20,7 +20,7 @@
     "key23_dir": {
       "type": "directory",
       "title": "KEY23 folder",
-      "description": "Where KEY23 is installed (the folder with start-studio). Leave empty if it is C:\\KEY23 or KEY23 in your home folder."
+      "description": "Where KEY23 is installed (the folder with start-studio, or Haraka.app on a Mac). Leave empty if it is installed in the usual place: Haraka in Applications on a Mac, the installer's folder on Windows, C:\\KEY23 or KEY23 in your home folder."
     }
   },
   "mcpServers": {

@@ -73,11 +73,13 @@
 - فيديوهاتك تبقى على جهازك.
 
 > **مهم:** الربط يعمل مع **استوديو KEY23 على الكمبيوتر** (ويندوز أو ماك)، لا مع نسخة المتصفح.
-> **تنزيل الاستوديو: قريبًا.** سنضع رابطه هنا.
+> **نزّل الاستوديو (2.2.0):** [ويندوز 10 و 11](https://github.com/key23studio/haraka/releases/download/v2.2.0/Haraka-Setup-2.2.0.exe) · [ماك بشريحة Apple](https://github.com/key23studio/haraka/releases/download/v2.2.0/Haraka-Mac-AppleChip-2.2.0.zip) · [ماك Intel](https://github.com/key23studio/haraka/releases/download/v2.2.0/Haraka-Mac-Intel-2.2.0.zip).
 
 ### ما تحتاجه
 
-1. استوديو KEY23 على جهازك (قريبًا).
+1. استوديو KEY23 على جهازك.
+   - ويندوز: شغّل الملف المنزّل، واتبع خطواته.
+   - ماك: فك الضغط، واسحب **Haraka** إلى «التطبيقات» (Applications)، وافتحه مرة. أول مرة: «إعدادات النظام» ← «الخصوصية والأمان» ← **«افتح على أي حال»**.
 2. تطبيق Claude للكمبيوتر، أو Claude Code، أو Codex.
 3. حساب في Claude، أو في ChatGPT لـCodex.
 
@@ -88,8 +90,8 @@
 3. نزّل [KEY23.mcpb](https://github.com/key23studio/haraka/raw/main/KEY23.mcpb).
 4. افتح الملف بنقرة مزدوجة. يفتحه تطبيق Claude ويعرض إضافة KEY23.
 5. اضغط **Install**.
-6. إن سألك عن **KEY23 folder**، فاختر المجلد الذي فيه الاستوديو (فيه ملف start-studio).
-   - إن كان الاستوديو في `C:\KEY23` أو في مجلد `KEY23` داخل مجلدك الشخصي، يجده وحده.
+6. إن سألك عن **KEY23 folder**، فاختر المجلد الذي فيه الاستوديو (فيه ملف start-studio)، أو **Haraka** في «التطبيقات» على الماك.
+   - إن كان مثبتًا في مكانه المعتاد (Haraka في «التطبيقات» على الماك، أو مجلد المثبّت على ويندوز)، يجده وحده.
 7. افتح محادثة جديدة، واكتب: **«اعرض مشاريعي في KEY23»**.
 
 > أسهل من ذلك: من داخل الاستوديو نفسه، افتح «مساعد Claude» واضغط **«أضف KEY23 إلى Claude»**. ينزل الملف ومجلده مكتوب فيه، ثم أكمل من الخطوة 4.
@@ -99,7 +101,28 @@
 ### الطريقة الثانية: Claude Code
 
 1. شغّل استوديو KEY23، واتركه مفتوحًا.
-2. في Claude Code اكتب الأمرين:
+2. الأسهل: أمر واحد في الطرفية. لا يحتاج شيئًا آخر على جهازك.
+   - على الماك، في Terminal:
+
+</div>
+
+```
+claude mcp add --scope user key23 -- /Applications/Haraka.app/Contents/Resources/app/runtime/node /Applications/Haraka.app/Contents/Resources/app/mcp/server.js
+```
+
+<div dir="rtl">
+
+   - على ويندوز، في PowerShell:
+
+</div>
+
+```
+claude mcp add --scope user key23 -- "$env:LOCALAPPDATA\Programs\Haraka\runtime\node.exe" "$env:LOCALAPPDATA\Programs\Haraka\mcp\server.js"
+```
+
+<div dir="rtl">
+
+   - أو، إن كان Node مثبتًا على جهازك، فاكتب في Claude Code الأمرين (ومعهما مهارة «حركة»):
 
 </div>
 
@@ -120,7 +143,7 @@
 
 <div dir="rtl">
 
-4. ابدأ جلسة جديدة، واكتب: **«اعرض مشاريعي في KEY23»**.
+4. ابدأ جلسة جديدة، واكتب: **«اعرض مشاريعي في KEY23»**. للتأكد من الربط: `claude mcp list`.
 
 ### الطريقة الثالثة: Codex (باشتراك ChatGPT)
 
@@ -213,11 +236,13 @@ Ask Claude (or Codex) in plain words and it edits your KEY23 project: fixes capt
 - Your videos stay on your computer.
 
 > **Important:** the connection works with the **KEY23 desktop studio** (Windows or Mac), not with the browser version.
-> **Studio download: coming soon.** Its link will be here.
+> **Download the studio (2.2.0):** [Windows 10 and 11](https://github.com/key23studio/haraka/releases/download/v2.2.0/Haraka-Setup-2.2.0.exe) · [Mac, Apple chip](https://github.com/key23studio/haraka/releases/download/v2.2.0/Haraka-Mac-AppleChip-2.2.0.zip) · [Mac, Intel](https://github.com/key23studio/haraka/releases/download/v2.2.0/Haraka-Mac-Intel-2.2.0.zip).
 
 ### What you need
 
-1. The KEY23 studio on your computer (coming soon).
+1. The KEY23 studio on your computer.
+   - Windows: run the downloaded file and follow its steps.
+   - Mac: unzip, drag **Haraka** into Applications, and open it once. The first time: System Settings → Privacy & Security → **Open Anyway**.
 2. The Claude desktop app, Claude Code, or Codex.
 3. A Claude account, or a ChatGPT one for Codex.
 
@@ -228,8 +253,8 @@ Ask Claude (or Codex) in plain words and it edits your KEY23 project: fixes capt
 3. Download [KEY23.mcpb](https://github.com/key23studio/haraka/raw/main/KEY23.mcpb).
 4. Double-click the file. Claude opens it and shows the KEY23 extension.
 5. Press **Install**.
-6. If it asks for the **KEY23 folder**, choose the folder the studio is in (the one with start-studio).
-   - If the studio is in `C:\KEY23` or in a `KEY23` folder in your home folder, it finds it by itself.
+6. If it asks for the **KEY23 folder**, choose the folder the studio is in (the one with start-studio), or **Haraka** in Applications on a Mac.
+   - Installed in the usual place (Haraka in Applications on a Mac, the installer's folder on Windows), it finds it by itself.
 7. Open a new chat and type: **"Show my KEY23 projects"**.
 
 > Easier still: inside the studio, open «Claude» and press **«Add KEY23 to Claude»**. The file comes with its folder filled in; go on from step 4.
@@ -237,15 +262,28 @@ Ask Claude (or Codex) in plain words and it edits your KEY23 project: fixes capt
 ### Option 2: Claude Code
 
 1. Start the KEY23 studio and keep it open.
-2. In Claude Code, run the two commands:
+2. Easiest: one command in a terminal. Nothing else needed on your computer.
+   - On a Mac, in Terminal:
+
+```
+claude mcp add --scope user key23 -- /Applications/Haraka.app/Contents/Resources/app/runtime/node /Applications/Haraka.app/Contents/Resources/app/mcp/server.js
+```
+
+   - On Windows, in PowerShell:
+
+```
+claude mcp add --scope user key23 -- "$env:LOCALAPPDATA\Programs\Haraka\runtime\node.exe" "$env:LOCALAPPDATA\Programs\Haraka\mcp\server.js"
+```
+
+   - Or, with Node on your computer, in Claude Code (this also adds the «Haraka» skill):
 
 ```
 /plugin marketplace add key23studio/haraka
 /plugin install key23@key23
 ```
 
-3. If it asks for the KEY23 folder, choose the studio's folder. To change it later: `/plugin configure key23@key23`.
-4. Start a new session and type: **"Show my KEY23 projects"**.
+3. If the plugin asks for the KEY23 folder, choose the studio's folder. To change it later: `/plugin configure key23@key23`.
+4. Start a new session and type: **"Show my KEY23 projects"**. To check the link: `claude mcp list`.
 
 ### Option 3: Codex (with a ChatGPT plan)
 

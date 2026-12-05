@@ -73,7 +73,7 @@
 - فيديوهاتك تبقى على جهازك.
 
 > **مهم:** الربط يعمل مع **استوديو KEY23 على الكمبيوتر** (ويندوز أو ماك)، لا مع نسخة المتصفح.
-> **نزّل الاستوديو (2.2.0):** [ويندوز 10 و 11](https://github.com/key23studio/haraka/releases/download/v2.2.0/Haraka-Setup-2.2.0.exe) · [ماك بشريحة Apple](https://github.com/key23studio/haraka/releases/download/v2.2.0/Haraka-Mac-AppleChip-2.2.0.zip) · [ماك Intel](https://github.com/key23studio/haraka/releases/download/v2.2.0/Haraka-Mac-Intel-2.2.0.zip).
+> **نزّل الاستوديو (2.3.3):** [ويندوز 10 و 11](https://github.com/key23studio/haraka/releases/download/v2.3.3/Haraka-Setup-2.3.3.exe) · [ماك بشريحة Apple](https://github.com/key23studio/haraka/releases/download/v2.3.3/Haraka-Mac-AppleChip-2.3.3.zip) · [ماك Intel](https://github.com/key23studio/haraka/releases/download/v2.3.3/Haraka-Mac-Intel-2.3.3.zip).
 
 ### ما تحتاجه
 
@@ -236,7 +236,7 @@ Ask Claude (or Codex) in plain words and it edits your KEY23 project: fixes capt
 - Your videos stay on your computer.
 
 > **Important:** the connection works with the **KEY23 desktop studio** (Windows or Mac), not with the browser version.
-> **Download the studio (2.2.0):** [Windows 10 and 11](https://github.com/key23studio/haraka/releases/download/v2.2.0/Haraka-Setup-2.2.0.exe) · [Mac, Apple chip](https://github.com/key23studio/haraka/releases/download/v2.2.0/Haraka-Mac-AppleChip-2.2.0.zip) · [Mac, Intel](https://github.com/key23studio/haraka/releases/download/v2.2.0/Haraka-Mac-Intel-2.2.0.zip).
+> **Download the studio (2.3.3):** [Windows 10 and 11](https://github.com/key23studio/haraka/releases/download/v2.3.3/Haraka-Setup-2.3.3.exe) · [Mac, Apple chip](https://github.com/key23studio/haraka/releases/download/v2.3.3/Haraka-Mac-AppleChip-2.3.3.zip) · [Mac, Intel](https://github.com/key23studio/haraka/releases/download/v2.3.3/Haraka-Mac-Intel-2.3.3.zip).
 
 ### What you need
 
